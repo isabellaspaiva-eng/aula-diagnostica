@@ -1,1 +1,1 @@
-oi
+int = int(input("alguma coisa: \n"))
